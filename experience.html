@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oliva | Home</title>
+    <title>Oliva | Experience</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,7 +23,350 @@
     <div id="navbar-container"></div>
     
     <main> 
-        <h1>Teste</h1>
+        
+        <!-- 1. The Experience -->
+        <!-- Apresentação da experiência-->
+
+        <section class="container text-center py-5">
+
+            <p class=" fw-semibold">
+                GOOD FOOD. BETTER COMPANY.
+            </p>   
+
+            <h1>The Experience.</h1>
+
+            <p class="mx-auto">
+                Long lunches, candlelit evenings and conversations worth lingering over.
+                Take a seat — we'll take care of the rest.   
+            </p>
+
+        </section>
+
+          
+        <!-- 2. A setting for every occasion -->
+        <!--Galeria do restaurante-->
+
+        <section class="container py-5">
+
+            <p class=" fw-semibold">
+                MAKE YOURSELF AT HOME
+            </p> 
+
+            <h2>A setting for every occasion.</h2>
+
+            <!--Galeria de fotos-->
+            <div class="row g-3">
+                
+                <div class="col-12 col-md-4">
+                    <!--Foto 1-->    
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <!--Foto 2-->   
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <!--Foto 3-->   
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 3. Chef's Specialties -->
+
+        <section class="container py-5">
+
+            <p class="fw-semibold">
+                Chef's Specialities
+            </p>
+
+            <h2>A few plates close to our heart.</h2>
+
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                <!--Primeiro prato-->
+                    <div class="col">
+                        <div class="card border-0 bg-transparent">
+
+                            <div class="card-body px-0">
+                                
+                                <div class="d-flex justify-content-between align-items-baseline">
+                                    <h3 class="card-title"> <!--Título--> </h3>
+                                    <span> <!--Preço--> </span>        
+                                </div>    
+
+                                <p class="card-text"> <!--Sobre o prato--> </p>
+
+                            </div>
+                        </div>
+                    </div>
+                
+                <!--Segundo prato-->
+                    <div class="col">
+                        <div class="card border-0 bg-transparent">
+
+                            <div class="card-body px-0">
+                                
+                                <div class="d-flex justify-content-between align-items-baseline">
+                                    <h3 class="card-title"> <!--Título--> </h3>
+                                    <span> <!--Preço--> </span>        
+                                </div>    
+
+                                <p class="card-text"> <!--Sobre o prato--> </p>
+
+                            </div>
+                        </div>
+                    </div>
+
+                <!--Terceiro prato-->
+                <div class="col">
+                        <div class="card border-0 bg-transparent">
+                            
+                            <div class="card-body px-0">
+                                
+                                <div class="d-flex justify-content-between align-items-baseline">
+                                    <h3 class="card-title"> <!--Título--> </h3>
+                                    <span> <!--Preço--> </span>        
+                                </div>    
+
+                                <p class="card-text"> <!--Sobre o prato--> </p>
+
+                            </div>
+                        </div>
+                    </div> 
+                </div>    
+
+            </div>
+
+        </section>
+
+
+        <!--Reservas-->
+        <!-- 4. Book Your Table -->
+
+        <section class="container-fluid py-5">
+
+            <div class="container">
+
+                <div class="row g-5">
+
+                    <!--Informações sobre as reservas-->
+                    <div class="col-12 col-md-6">
+
+                        <p class="fw-semibold">
+                            A SEAT AT YOUR TABLE
+                        </p>
+
+                        <h2>Book Your Table.</h2>
+
+                        <p>
+                            Make time for something delicious. Send us your preferred
+                            date and time, and we'll welcome you with a little OLIVA hospitality.
+                        </p>
+
+                        <p>
+                            Tuesday Sunday<br>
+                            Lunch: 12:00 15:00<br>
+                            Dinner: 18:30 22:30
+                        </p>
+
+                        <p>
+                            For parties larger than 12, please contact us directly.
+                            This prototype records a simulated request only.
+                        </p>
+
+                    </div>
+
+                    <!--Formulário de reservas-->
+                    <div class="col-12 col-md-6">
+
+                        <form>
+
+                            <div class="row g-3">
+
+                                <div class="col-12 col-md-6">
+                                    <label for="reservationName" class="form-label">Full name *</label>
+
+                                    <input type="text" class="form-control" id="reservationName">                      
+                                </div>
+
+                                <div class="col-12 col-md-6">
+                                    <label for="reservationEmail" class="form-label">Email address *</label>
+
+                                    <input type="email" class="form-control" id="reservationEmail">                      
+                                </div>
+
+                                <div class="col-12 col-md-6">
+                                    <label for="reservationDate" class="form-label">Date *</label>
+
+                                    <input type="date" class="form-control" id="reservationDate">                      
+                                </div>
+
+                                <div class="col-12 col-md-6">
+                                    <label for="reservationDate" class="form-label">Date *</label>
+
+                                     <!--Seleção da hora-->                     
+                                </div>
+
+                                <div class="col-12 col-md-6">
+                                    <label for="reservationGuests" class="form-label">Number of guests *</label>
+
+                                    <!--Seleção de convidados-->                     
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="reservationNotes" class="form-label">Additional observations</label>   
+
+                                    <textarea class="form-control" id="reservationNotes" rows="4"></textarea>
+                                </div>
+
+                                <div class="col-12">
+                                    <button type="submit" class="btn">Request Reservation</button>   
+                                </div>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+                </div>
+
+            </div>   
+
+        </section>
+
+       <!-- 5. FAQ -->         
+
+       <section class="container py-5">
+
+            <div class="row justify-content-center">
+
+                <div class="col-12 col-lg-8">
+
+                    <p class="fw-semibold">A FEW HELPFUL DETAILS</p>
+
+                    <h2>Before you join us.</h2>
+
+                    <div class="accordion accordion-flush" id="experienceFAQ">
+
+                        <!--Pergunta 1-->
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">
+                                    What are your opening hours?
+                                </button>
+                            </h3>   
+
+                            <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#experienceFAQ">
+
+                                <div class="accordion-body">
+                                    We welcome you Tuesday - Sunday, for lunch
+                                    12:00 - 15:00 and dinner 18:30 - 22:30.
+                                    We are closed on Mondays.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!--Pergunta 2-->
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">
+                                    How many guests can I book for?
+                                </button>
+                            </h3>   
+
+                            <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#experienceFAQ">
+
+                                <div class="accordion-body">
+                                    For parties larger than 12, please contact us directly.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!--Pergunta 3-->
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">
+                                    What is your cancellation policy?
+                                </button>
+                            </h3>   
+
+                            <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#experienceFAQ">
+
+                                <div class="accordion-body">
+                                    Please contact our team directly if you need to
+                                    cancel or change your reservation.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!--Pergunta 4-->
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqFour" aria-expanded="false" aria-controls="faqFour">
+                                    Is my reservation confirmed immediately?
+                                </button>
+                            </h3>   
+
+                            <div id="faqFour" class="accordion-collapse collapse" data-bs-parent="#experienceFAQ">
+
+                                <div class="accordion-body">
+                                    Submitting a reservation request does not mean
+                                    it is immediately confirmed. Please wait for
+                                    confirmation from our team.
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+       </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     </main>
 
 
