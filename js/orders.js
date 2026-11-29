@@ -91,14 +91,35 @@ const productList = document.getElementById("orderProductList");
 
 for (let i = 0; i < dishes.length; i++) {
 
-      productList.innerHTML += `
-        <article>
-        <img src="${dishes[i].image}" alt="${dishes[i].name}">
-            <h3>${dishes[i].name}</h3>
-            <p>${dishes[i].price} €</p>
-            <p>${dishes[i].description}</p>
-            
-            <button>Add to Order +</button>
+ productList.innerHTML += `
+        <article class="col-12 col-md-6 col-lg-4">
+
+            <div class="h-100 d-flex flex-column">
+
+                <img src="${dishes[i].image}"
+                     class="img-fluid w-100 rounded-1"
+                     alt="${dishes[i].name}">
+
+                <div class="d-flex justify-content-between align-items-center mt-3">
+
+                    <h3 class="h4 mb-0">${dishes[i].name}</h3>
+
+                    <span class="small text-nowrap ms-2">
+                        €${dishes[i].price.toFixed(2)}
+                    </span>
+
+                </div>
+
+                <p class="mt-3 mb-2">
+                    ${dishes[i].description}
+                </p>
+
+                <button class="btn btn-light border shadow-sm w-100 mt-auto">
+                    Add to Order +
+                </button>
+
+            </div>
+
         </article>
     `;
 }
