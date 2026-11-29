@@ -35,10 +35,19 @@ body {
     color: var(--carvao);
     font-family: var(--font-main);
 }
+.background-orders{
+ background-color: var(--salvia-clara);
+}
 
 /* FONTES APLICADAS */
 h1,h2,h3,h4,h5 {
     font-family: var(--font-title);
+}
+
+/* BOTÕES */
+.btn-light:hover {
+    background-color:var(--marfim);
+    border-color: #645a46;
 }
 
 /* CONFIGURAÇÃO FOOTER*/
