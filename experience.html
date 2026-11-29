@@ -29,6 +29,7 @@
         <!-- 1. The Experience -->
         <!-- Apresentação da experiência-->
 
+
         <section class="container text-center py-5">
 
             <p class=" fw-semibold">
@@ -41,10 +42,17 @@
                 Long lunches, candlelit evenings and conversations worth lingering over.
                 Take a seat — we'll take care of the rest.   
             </p>
-
+            
         </section>
 
-          
+          <!--Foto do interior do restaurante-->  
+          <section class="container">
+
+            <img src="img/place/place-view.png" alt="Interior do restaurante OLIVA" class="img-fluid w-100">
+
+          </section>
+
+
         <!-- 2. A setting for every occasion -->
         <!--Galeria do restaurante-->
 
@@ -60,15 +68,21 @@
             <div class="row g-3">
                 
                 <div class="col-12 col-md-4">
-                    <!--Foto 1-->    
+                    
+                    <img src="img/place/place-view.png" alt="Interior do restaurante" class="img-fluid">
+
                 </div>
 
                 <div class="col-12 col-md-4">
-                    <!--Foto 2-->   
+                    
+                    <img src="img/hero-banner.png" alt="Mesa preparada para uma refeição" class="img-fluid">
+
                 </div>
 
                 <div class="col-12 col-md-4">
-                    <!--Foto 3-->   
+                    
+                   <img src="img/dishes/dishes-tartare.png" alt="Prato de tartare" class="img-fluid">
+
                 </div>
 
             </div>
@@ -86,20 +100,23 @@
 
             <h2>A few plates close to our heart.</h2>
 
+            <!--Cards de apresentação dos pratos-->
             <div class="row row-cols-1 row-cols-md-3 g-4">
 
                 <!--Primeiro prato-->
                     <div class="col">
                         <div class="card border-0 bg-transparent">
 
+                            <img src="img/dishes/dishes-tartare.png" class="card-img-top" alt="Tuna tartare">
+
                             <div class="card-body px-0">
                                 
                                 <div class="d-flex justify-content-between align-items-baseline">
-                                    <h3 class="card-title"> <!--Título--> </h3>
-                                    <span> <!--Preço--> </span>        
+                                    <h3 class="card-title"> Tuna Tartare </h3>
+                                    <span> €16.00 </span>        
                                 </div>    
 
-                                <p class="card-text"> <!--Sobre o prato--> </p>
+                                <p class="card-text"> Fresh tuna, avocado, citrus dressing and delicate microgreens. </p>
 
                             </div>
                         </div>
@@ -109,14 +126,16 @@
                     <div class="col">
                         <div class="card border-0 bg-transparent">
 
+                            <img src="img/dishes/dishes-salmao.png" class="card-img-top" alt="Herb-crusted sea bass">
+
                             <div class="card-body px-0">
                                 
                                 <div class="d-flex justify-content-between align-items-baseline">
-                                    <h3 class="card-title"> <!--Título--> </h3>
-                                    <span> <!--Preço--> </span>        
+                                    <h3 class="card-title"> Herb-Crusted Sea Bass </h3>
+                                    <span> €26.00 </span>        
                                 </div>    
 
-                                <p class="card-text"> <!--Sobre o prato--> </p>
+                                <p class="card-text"> Atlantic sea bass, seasonal vegetables and a bright lemon-herb butter. </p>
 
                             </div>
                         </div>
@@ -126,14 +145,16 @@
                 <div class="col">
                         <div class="card border-0 bg-transparent">
                             
+                            <img src="img/dishes/dishes-mushroom-risotto.png" class="card-img-top" alt="Wild mushroom risotto">
+
                             <div class="card-body px-0">
                                 
                                 <div class="d-flex justify-content-between align-items-baseline">
-                                    <h3 class="card-title"> <!--Título--> </h3>
-                                    <span> <!--Preço--> </span>        
+                                    <h3 class="card-title"> Wild Mushroom Risotto </h3>
+                                    <span> €22.00 </span>        
                                 </div>    
 
-                                <p class="card-text"> <!--Sobre o prato--> </p>
+                                <p class="card-text"> Arborio rice, woodland mushrooms, aged Parmesan and truffle oil. </p>
 
                             </div>
                         </div>
@@ -191,31 +212,68 @@
                                 <div class="col-12 col-md-6">
                                     <label for="reservationName" class="form-label">Full name *</label>
 
-                                    <input type="text" class="form-control" id="reservationName">                      
+                                    <input type="text" class="form-control" id="reservationName" required>                      
                                 </div>
 
                                 <div class="col-12 col-md-6">
                                     <label for="reservationEmail" class="form-label">Email address *</label>
 
-                                    <input type="email" class="form-control" id="reservationEmail">                      
+                                    <input type="email" class="form-control" id="reservationEmail" required>                      
                                 </div>
 
                                 <div class="col-12 col-md-6">
                                     <label for="reservationDate" class="form-label">Date *</label>
 
-                                    <input type="date" class="form-control" id="reservationDate">                      
+                                    <input type="date" class="form-control" id="reservationDate" required>                      
                                 </div>
 
                                 <div class="col-12 col-md-6">
-                                    <label for="reservationDate" class="form-label">Date *</label>
+                                    <label for="reservationTime" class="form-label">Preferred time *</label>
 
-                                     <!--Seleção da hora-->                     
+                                     <select class="form-select" id="reservationTime" required>
+
+                                        <option value="" selected disabled>Select a time</option>
+
+                                        <option value="12:00">12:00</option>
+                                        <option value="12:30">12:30</option>
+                                        <option value="13:00">13:00</option>
+                                        <option value="13:30">13:30</option>
+                                        <option value="14:00">14:00</option>
+                                        <option value="14:30">14:30</option>
+
+                                        <option value="18:30">18:30</option>
+                                        <option value="19:00">19:00</option>
+                                        <option value="19:30">19:30</option>
+                                        <option value="20:00">20:00</option>
+                                        <option value="20:30">20:30</option>
+                                        <option value="21:00">21:00</option>
+                                        <option value="21:30">21:30</option>
+                                        <option value="22:00">22:00</option>
+
+                                     </select>                    
                                 </div>
 
                                 <div class="col-12 col-md-6">
                                     <label for="reservationGuests" class="form-label">Number of guests *</label>
 
-                                    <!--Seleção de convidados-->                     
+                                    <select class="form-select" id="reservationGuests" required>
+
+                                      <option value="" selected disabled>Select guests</option>
+
+                                        <option value="1">1 guest</option>
+                                        <option value="2">2 guests</option>
+                                        <option value="3">3 guests</option>
+                                        <option value="4">4 guests</option>
+                                        <option value="5">5 guests</option>
+                                        <option value="6">6 guests</option>
+                                        <option value="7">7 guests</option>
+                                        <option value="8">8 guests</option>
+                                        <option value="9">9 guests</option>
+                                        <option value="10">10 guests</option>
+                                        <option value="11">11 guests</option>
+                                        <option value="12">12 guests</option>     
+
+                                    </select>  
                                 </div>
 
                                 <div class="col-12">
@@ -340,34 +398,6 @@
 
             </div>
        </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
     </main>
 
