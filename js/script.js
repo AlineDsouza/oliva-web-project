@@ -70,3 +70,15 @@ if (contactForm){
     
     });
 }
+
+// Simula uma reserva depois que o navegador valida os campos obrigatórios.
+const reservationForm = document.getElementById("reservationForm");
+
+if (reservationForm) {
+    reservationForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        document.getElementById("reservationFeedback").textContent =
+            "Demo complete. No table has been booked.";
+        reservationForm.reset();
+    });
+}
