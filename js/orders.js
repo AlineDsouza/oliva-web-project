@@ -1,3 +1,4 @@
+/* ARRAY moved to dishes.js for sharing with other pages
 //Orders - listagem de produtos
 const dishes = [
 
@@ -86,6 +87,7 @@ const dishes = [
     }
 
 ];
+*/
 
 const productList = document.getElementById("orderProductList");
 
