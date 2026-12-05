@@ -1,0 +1,36 @@
+.location-map {
+    min-height: clamp(11rem, 22vw, 22rem);
+    background-image: url("../img/place/place-view.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.location-marker { background: var(--verde-floresta); color: var(--branco); }
+
+.experience-banner { aspect-ratio: 2.2 / 1; }
+.gallery-photo { height: clamp(11rem, 19vw, 19rem); }
+.dish-photo { aspect-ratio: 1.28 / 1; }
+
+.oliva-page .section-label {
+    color: var(--verde-floresta);
+    font-size: .75rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+.oliva-page h2 { font-size: clamp(2rem, 3.5vw, 3rem); }
+.sage-section { background-color: var(--salvia-clara); }
+.oliva-page .btn-oliva {
+    --bs-btn-color: var(--branco);
+    --bs-btn-bg: var(--verde-floresta);
+    --bs-btn-hover-color: var(--branco);
+    --bs-btn-hover-bg: var(--carvao);
+    --bs-btn-active-bg: var(--carvao);
+    --bs-btn-active-color: var(--branco);
+    --bs-btn-focus-shadow-rgb: 52, 72, 59;
+}
+.oliva-page :is(.btn, .form-control, .form-select) { border-radius: 0; }
+#experienceFAQ {
+    --bs-accordion-bg: transparent;
+    --bs-accordion-active-bg: transparent;
+    --bs-accordion-active-color: var(--verde-floresta);
+}
