@@ -34,8 +34,8 @@ const footer_html_text = `
                     </p>
 
                     <nav class="d-flex gap-3" aria-label="Redes sociais">
-                        <a href="#"><img src="/icons/instagram.png" alt="Instagram"></a>
-                        <a href="#"><img src="/icons/facebook.png" alt="Facebook"></a>
+                        <a href="#"><img src="icons/instagram.png" alt="Instagram"></a>
+                        <a href="#"><img src="icons/facebook.png" alt="Facebook"></a>
                     </nav>
 
                 </section>
