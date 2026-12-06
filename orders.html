@@ -18,7 +18,7 @@
 
 </head>
 
-<body>
+<body class="darkmode">
     <!--Header-->
     <header>
         <!--Componente Navbar-->
@@ -28,32 +28,197 @@
     <!--Main-->
     <main class="background-orders"> 
          <!-- Página de intrdução -->
-        <section>
+    <section class="text-center py-5">
 
-            <p>Your Oliva, to take home</p>
+        <p class="small text-uppercase mb-3">Your Oliva, to take home</p>
 
-            <h1>Online Orders</h1>
+        <h1 class="display-3 mb-3">Online Orders</h1>
 
-            <p>Select your favourites and we'll prepare them for your collection. </p>
+        <p class="mb-3">Select your favourites and we'll prepare them for your collection.</p>
 
-            <p>Collection at the restaurant only</p>
+        <p class="small mb-0">
+            <i class="bi bi-bag me-2">
+            </i>Collection at the restaurant only
+        </p>
 
-        </section>
-         <div class="container">
+    </section>
 
+         <div class="container 4">
              <!-- Exibir pratos através do javascript-->
-             <h2>Our Selection</h2>
-             
              <div id="orderProductList" class="row g-4"></div>
-             
         </div>
-        <section>
 
+        <!-- Carrrinhos e dados do cliente -->
+        <section>
+  
+            <div  class="container py-5 mt-3 px-4">
+            <hr>
+
+            <div class="row g-5 g-lg-0 justify-content-between">
+                
+                 <div class="col-12 col-lg-5 mt-5">
+                <!-- Meu pedido -->
+                <p>MADE FOR YOU</p>
+                <h2 class="fs-1 mb-4">Your Order</h2>
+
+                <div id="cartList" class="text-center py-5 mb-5" >
+                    <img src="icons/shopping-bag-dark.png" alt="shopping bag">
+                    <p class="fs-6 text-secondary">Your basket is waiting for something delicious.</p>
+                </div>
+                
+            <div class="mt-4">
+
+                <p class="d-flex justify-content-between">Subtotal:<span id="subtotal">€0.00</span></p>
+
+                <p class="d-flex justify-content-between">Collection:<span>Complimentary</span></p><hr>
+
+                <p class="fs-4 d-flex justify-content-between fw-bold">Total:<span id="total" >€0.00</span>
+                </p>
+
+            </div>
+
+            </div>
+
+            <!-- Detalhes do pedido -->
+            <div class="col-12 col-lg-6 mt-5">
+                <p>THE FINISHING TOUCHES</p>
+                <h2>Collection Details</h2>
+
+                <p class="fs-6 text-secondary">Add a dish to your order to enter your collection details.</p>
+
+            <form id="orderForm" class="d-none">
+
+                <!-- Nome -->
+                <label for="customerName">Name</label>
+
+                <input type="text" id="customerName" class="form-control">
+
+                <div class="invalid-feedback">
+                    Please enter your name.
+                </div>
+
+            <!-- Email -->
+                <div class="mb-3">
+                    <label for="customerEmail" class="form-label">Email</label>
+                    <input type="email" id="customerEmail" class="form-control">
+
+                    <div class="invalid-feedback">
+                        Please enter a valid email address.
+                    </div>
+                </div>
+
+                <!-- Phone -->
+                <div class="mb-3">
+                    <label for="customerPhone" class="form-label">Phone</label>
+                    <input type="tel" id="customerPhone" class="form-control">
+
+                    <div class="invalid-feedback">
+                        Please enter your phone number.
+                    </div>
+                </div>
+
+                <!-- Collection Date -->
+                <div class="mb-3">
+                    <label for="collectionDate" class="form-label">Collection Date</label>
+                    <input type="date" id="collectionDate" class="form-control">
+
+                    <div class="invalid-feedback">
+                        Please select a collection date.
+                    </div>
+                </div>
+
+                <!-- Collection Time -->
+                <div class="mb-3">
+                    <label for="collectionTime" class="form-label">Collection Time</label>
+                    <input type="time" id="collectionTime" class="form-control">
+
+                    <div class="invalid-feedback">
+                        Please select a collection time between 12:00 and 22:00.
+                    </div>
+                </div>
+
+                <button class="btn btn-green d-inline-flex align-items-center justify-content-center gap-3 px-4 py-3 rounded-0">
+                    Finalize Order
+                    <img src="icons/arrow-up-right-white.svg" alt="white arrow up right">
+                </button>
+
+                        </form>
+
+                <p id="orderDishes"></p>
+
+            </div>
+        </div> 
+        <hr>
         </section>
+
+        <!-- chamada-->
+
+
+<section class="py-3">
+    <div class="container mb-5 small 4">
+
+        <div class="border-top pt-1">
+
+            <div class="col-lg-10 mx-auto">
+                <div class="row g-3">
+
+                    <!-- Location -->
+                    <div class="col-12 col-md-4">
+                        <div class="d-grid gap-1">
+                            <div class="d-flex align-items-center gap-2">
+                                <img src="icons/location-black.png" alt="Location" width="18" height="18">
+                                <p class="mb-0">Find your collection</p>
+                            </div>
+
+                            <p class="text-secondary mb-0">
+                                Rua das Oliveiras 10, Porto
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Opening Hours -->
+                    <div class="col-12 col-md-4">
+                        <div class="d-grid gap-1">
+                            <p class="mb-0">Opening hours</p>
+
+                            <p class="text-secondary mb-0">Tuesday – Sunday</p>
+                            <p class="text-secondary mb-0">Lunch 12:00 – 15:00</p>
+                            <p class="text-secondary mb-0">Dinner 18:30 – 22:30</p>
+                        </div>
+                    </div>
+
+                    <!-- Collection -->
+                    <div class="col-12 col-md-4">
+                        <div class="d-grid gap-1">
+                            <p class="mb-0">A smooth collection</p>
+
+                            <p class="text-secondary mb-0">
+                                Come to our collection counter at your chosen time and bring
+                                your order reference. All orders are for collection, not delivery.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Explore Menu -->
+            <div class="text-center mt-5 small">
+                <p class="text-secondary mb-2 ">
+                    Prefer to browse first? 
+                    <a href="menu.html" class="menu-link text-dark text-decoration-none pb-2 fw-semibold">
+                        Explore our Menu
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
 
 
     </main>
-
 
     <!--Componente Footer-->
     <div id="footer-container"></div>

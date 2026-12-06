@@ -30,6 +30,10 @@ fetch("components/navbar.html")
 
     <!-- Ações da navbar -->
     <div>
+        <button class="" id="theme-switch">
+            <img src="/oliva-web-project/icons/moon.svg" alt="">
+            <img src="/oliva-web-project/icons/sun.svg" alt="">            
+        </button>
         <a href="orders.html" aria-label="Ver encomendas"></a>
         <a href="experience.html">
             Book a Table
