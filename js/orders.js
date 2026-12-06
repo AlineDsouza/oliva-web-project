@@ -297,9 +297,9 @@ orderForm.addEventListener("submit", function(event) {
         return;
     }
 
- //   document.getElementById("orderDishes").textContent =
- //       "Your order has been placed successfully!";
+  // Feedback do pedido
 
+    alert("Your order has been successfully placed! Thank you for choosing OLIVA.");
     orderForm.reset();
 
     clearCart();
