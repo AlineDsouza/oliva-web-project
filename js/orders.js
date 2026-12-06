@@ -162,12 +162,24 @@ function updateCart() {
 
     const cartList = document.getElementById("cartList");
 
+    const form = document.getElementById("orderForm");
+
+        if (cart.length === 0) {
+            form.classList.add("d-none");
+        } else {
+            form.classList.remove("d-none");
+        }
+
+
     cartList.innerHTML = "";
 
     let total = 0;
 
     if (cart.length === 0) {
-        cartList.innerHTML = "<p>Your basket is waiting for something delicious.</p>";
+           cartList.innerHTML = `
+           <img src="icons/shopping-bag-dark.png" alt="shopping bag">
+           <p class="fs-6 text-secondary">Your basket is waiting for something delicious.
+           </p>`;
     }
 
     for (let i = 0; i < cart.length; i++) {
@@ -177,22 +189,61 @@ function updateCart() {
         total += dish.price * dish.quantidade;
 
         cartList.innerHTML += `
-            <div>
-                <p>${dish.name}</p>
-                <p>€${dish.price.toFixed(2)}</p>
+                <div class="border-bottom py-1">
 
-                <button onclick="diminuirPrato(${i})">-</button>
+        <div class="d-flex align-items-center gap-2 text-start">
 
-                <span>${dish.quantidade}</span>
+        <div class="d-flex align-items-center gap-2">
+            <img src="${dish.image}" alt="${dish.name}"
+                class="rounded "
+                width="88" height="88"
+                style="object-fit: cover;">
+        </div>
 
-                <button onclick="aumentarPrato(${i})">+</button>
+            <div class="col-6">
+                <p class="mb-2">${dish.name}</p>
+
+                <div class="d-flex align-items-center gap-3">
+
+                    <button class="btn btn-outline-dark btn-sm"
+                            onclick="diminuirPrato(${i})">-</button>
+
+                    <span>${dish.quantidade}</span>
+
+                    <button class="btn btn-outline-dark btn-sm"
+                            onclick="aumentarPrato(${i})">+</button>
+
+                </div>
             </div>
+
+        <div class="col-3 text-end">
+
+            <p>€${dish.price.toFixed(2)}</p>
+
+            <button type="button" class="btn btn-link text-dark p-0"
+                    onclick="removerPrato(${i})">
+                <img src="icons/trash-dark.png" alt="Remove dish" width="18">
+            </button>
+
+        </div>
+
+        </div>
+
+    </div>
         `;
     }
 
     document.getElementById("subtotal").innerHTML = "€" + total.toFixed(2);
 
     document.getElementById("total").innerHTML = "€" + total.toFixed(2);
+}
+
+// Função que remove um prato específico do carrinho
+function removerPrato(i) {
+
+    cart.splice(i, 1);
+
+    updateCart();
 }
 
 
@@ -232,3 +283,24 @@ function clearCart() {
 
     updateCart();
 }
+
+// Formulário de pedido do cliente
+
+const orderForm = document.getElementById("orderForm");
+
+orderForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    if (cart.length === 0) {
+        alert("Please add at least one dish to your basket!");
+        return;
+    }
+
+ //   document.getElementById("orderDishes").textContent =
+ //       "Your order has been placed successfully!";
+
+    orderForm.reset();
+
+    clearCart();
+});

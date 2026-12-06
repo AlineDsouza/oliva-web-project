@@ -139,3 +139,21 @@ footer a:hover {
 .price {
     color: var(--base-variant);
 }
+
+/*-----------homePage elements-----------*/
+.btn-green {
+    background-color: var(--base-variant);
+    color: white;
+    border: 1px solid var(--base-variant);
+    font-family: var(--font-main);
+}
+
+.btn-green img {
+    width: 18px;
+}
+
+.btn-green:hover {
+    background-color: #486351;
+    color: white;
+    transition: 0.3s;
+}
