@@ -47,7 +47,63 @@
              <div id="orderProductList" class="row g-4"></div>
              
         </div>
+
+        <!-- Carrrinhos e dados do cliente -->
         <section>
+
+        <div>
+
+            <!-- Meu pedido -->
+            <div>
+                <p>MADE FOR YOU</p>
+                <h2>Your Order</h2>
+
+                <div id="cartList">
+                    <p>Your basket is waiting for something delicious.</p>
+                </div>
+                <button onclick="clearCart()">Clear Cart</button>
+
+                <div>
+                    <p>Subtotal: <span id="subtotal">€0.00</span></p>
+                    <p>Collection: Complimentary</p>
+                    <h3>Total: <span id="total">€0.00</span></h3>
+                </div>
+
+            </div>
+
+            <!-- Detalhes do pedido -->
+            <div>
+                <p>THE FINISHING TOUCHES</p>
+                <h2>Collection Details</h2>
+
+                <p>Add a dish to your order to enter your collection details.</p>
+
+            <form id="orderForm">
+
+                <label for="customerName">Name</label>
+                <input type="text" id="customerName" required>
+
+                <label for="customerEmail">Email</label>
+                <input type="email" id="customerEmail" required>
+
+                <label for="customerPhone">Phone</label>
+                <input type="tel" id="customerPhone" required>
+
+                <label for="collectionDate">Collection Date</label>
+                <input type="date" id="collectionDate" required>
+
+                <label for="collectionTime">Collection Time</label>
+                <input type="time" id="collectionTime" min="12:00" max="22:00" step="1800" required>
+
+                <button type="submit">Finalize Order</button>
+
+            </form>
+
+                <p id="orderDishes"></p>
+
+            </div>
+
+        </div>
 
         </section>
 
