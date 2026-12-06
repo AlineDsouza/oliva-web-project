@@ -91,6 +91,8 @@ const dishes = [
 
 const productList = document.getElementById("orderProductList");
 
+let cart = [];
+
 for (let i = 0; i < dishes.length; i++) {
 
  productList.innerHTML += `
@@ -116,12 +118,117 @@ for (let i = 0; i < dishes.length; i++) {
                     ${dishes[i].description}
                 </p>
 
-                <button class="btn btn-light border shadow-sm w-100 mt-auto">
-                    Add to Order +
-                </button>
+            <button class="btn btn-light border shadow-sm w-100 mt-auto"
+                    onclick="addToCart(${i})">
+                Add to Order +
+            </button>
 
             </div>
 
         </article>
     `;
+}
+
+// Função que adiciona os pratos ao carrinho
+function addToCart(i) {
+
+    let dish = dishes[i];
+    let existe = false;
+
+    for (let posicao = 0; posicao < cart.length; posicao++) {
+
+        if (cart[posicao].name == dish.name) {
+
+            existe = true;
+
+            if (cart[posicao].quantidade < 5) {
+                cart[posicao].quantidade++;
+            }
+        }
+    }
+
+    if (existe == false) {
+
+        dish.quantidade = 1;
+        cart.push(dish);
+    }
+
+    updateCart();
+}
+
+
+// Função que apresenta os apresenta os pratos no carrinho
+function updateCart() {
+
+    const cartList = document.getElementById("cartList");
+
+    cartList.innerHTML = "";
+
+    let total = 0;
+
+    if (cart.length === 0) {
+        cartList.innerHTML = "<p>Your basket is waiting for something delicious.</p>";
+    }
+
+    for (let i = 0; i < cart.length; i++) {
+
+        let dish = cart[i];
+
+        total += dish.price * dish.quantidade;
+
+        cartList.innerHTML += `
+            <div>
+                <p>${dish.name}</p>
+                <p>€${dish.price.toFixed(2)}</p>
+
+                <button onclick="diminuirPrato(${i})">-</button>
+
+                <span>${dish.quantidade}</span>
+
+                <button onclick="aumentarPrato(${i})">+</button>
+            </div>
+        `;
+    }
+
+    document.getElementById("subtotal").innerHTML = "€" + total.toFixed(2);
+
+    document.getElementById("total").innerHTML = "€" + total.toFixed(2);
+}
+
+
+// Função que remove os pratos do carrinho
+function diminuirPrato(i) {
+
+    cart[i].quantidade--;
+
+    if (cart[i].quantidade === 0) {
+        cart.splice(i, 1);
+    }
+
+    updateCart();
+}
+
+// Função que aumenta a quantidade dos pratos
+function aumentarPrato(i) {
+
+    if (cart[i].quantidade < 5) {
+
+        cart[i].quantidade++;
+
+    } else {
+
+        alert("Maximum 5 units per dish!");
+
+    }
+
+    updateCart();
+}
+
+
+// Função que limpa o carrinho
+function clearCart() {
+
+    cart = [];
+
+    updateCart();
 }
