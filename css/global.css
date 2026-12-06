@@ -40,6 +40,9 @@ body {
  background-color: var(--salvia-clara);
 }
 
+.olive{
+    color: color-mix(#F5EFE5 38%, #292522) 
+}
 /* FONTES APLICADAS */
 h1,h2,h3,h4,h5 {
     font-family: var(--font-title);
@@ -138,4 +141,23 @@ footer a:hover {
 }
 .price {
     color: var(--base-variant);
+}
+
+/* -------- about us ------ */
+.title-about {
+    font-size: 70px;
+}
+.cover-photo {
+    max-height: 500px;
+}
+.card-photo {
+    max-width: 650px;
+    max-height: 450px;
+}
+.gallery-photo {
+    max-height: 250px;
+}
+
+.staff-photo small {
+    font-size: 12px;
 }
