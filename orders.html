@@ -37,8 +37,8 @@
         <p class="mb-3">Select your favourites and we'll prepare them for your collection.</p>
 
         <p class="small mb-0">
-            <i class="bi bi-bag me-2">
-            </i>Collection at the restaurant only
+            <p class="bi bi-bag me-2">
+            </p>Collection at the restaurant only
         </p>
 
     </section>
@@ -107,7 +107,7 @@
                     </div>
                 </div>
 
-                <!-- Phone -->
+                <!-- Telefone -->
                 <div class="mb-3">
                     <label for="customerPhone" class="form-label">Phone</label>
                     <input type="tel" id="customerPhone" class="form-control">
@@ -117,26 +117,55 @@
                     </div>
                 </div>
 
-                <!-- Collection Date -->
+                <!-- data coleta -->
                 <div class="mb-3">
                     <label for="collectionDate" class="form-label">Collection Date</label>
                     <input type="date" id="collectionDate" class="form-control">
 
                     <div class="invalid-feedback">
                         Please select a collection date.
+                    </div> <br>
+                    
+                    <!-- horário de coleta -->
+                    <div class="col-12 col-lg-6">
+                        <label for="collectionTime" class="form-label">Collection time *</label>
+                        
+                        <select class="form-select col-12" id="collectionTime" required>
+                            
+                            <option value="" selected disabled>Select a time</option>
+                            
+                            <option value="12:00">12:00</option>
+                            <option value="12:30">12:30</option>
+                            <option value="13:00">13:00</option>
+                            <option value="13:30">13:30</option>
+                            <option value="14:00">14:00</option>
+                            <option value="14:30">14:30</option>
+                            
+                            <option value="18:30">18:30</option>
+                            <option value="19:00">19:00</option>
+                            <option value="19:30">19:30</option>
+                            <option value="20:00">20:00</option>
+                            <option value="20:30">20:30</option>
+                            <option value="21:00">21:00</option>
+                            <option value="21:30">21:30</option>
+                            <option value="22:00">22:00</option>
+                            
+                        </select>
                     </div>
+                        
+                        <div class="invalid-feedback">
+                            Please select a collection time.
+                        </div> <br>
+                        
+                        <!--Mensagem-->
+                        <div class="col-12">
+                            <label for="contactMessage" class="form-label">Message *</label>
+                            <textarea class="form-control" id="contactMessage" rows="4" required></textarea>
+                            <div class="invalid-feedback">Please enter your message.</div>
+                        </div>
+
+
                 </div>
-
-                <!-- Collection Time -->
-                <div class="mb-3">
-                    <label for="collectionTime" class="form-label">Collection Time</label>
-                    <input type="time" id="collectionTime" class="form-control">
-
-                    <div class="invalid-feedback">
-                        Please select a collection time between 12:00 and 22:00.
-                    </div>
-                </div>
-
                 <button class="btn btn-green d-inline-flex align-items-center justify-content-center gap-3 px-4 py-3 rounded-0">
                     Finalize Order
                     <img src="icons/arrow-up-right-white.svg" alt="white arrow up right">
