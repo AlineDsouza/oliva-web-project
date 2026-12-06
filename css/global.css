@@ -2,38 +2,89 @@
 *{
     margin: 0;
     padding: 0;
+    transition: background-color 0.4s;
 }
 
 :root {
     /* cores */
+    --base-color: #292522;
     --base-variant: #34483B;
+    --content-text: color-mix(in srgb, #F5EFE5 38%, #292522);
+    --background-primary: #F5EFE5;
     --background-secondary: #DFE0D1;
-    --marfim: #F5EFE5;
+
     --salvia-clara: #DFE0D1;
-    --carvao: #292522;
     --branco--transparent: #ffffffa6;
     --branco: #FFFFFF;
-
+    
         /* Tipografia */
     --font-title: 'Cormorant Garamond', Georgia, serif;
     --font-main: 'DM Sans', sans-serif;
 }
 
+/*------------------ DARK MODE ------------------ */
+.darkmode {
+    --base-color: #ffffff;
+    --base-variant: #C5A46D;
+    --content-text: color-mix(in srgb, #F5EFE5 62%, #292522);
+    --background-primary: #292522;
+    --background-secondary: #31312B;
+}
+
+#theme-switch {
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    border-radius: 50%;
+    background-color: var(--background-primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*----------- hide sun and moon --------------*/
+#theme-switch img:last-child{
+    display: none;
+}
+.darkmode #theme-switch img:first-child{
+    display: none;
+}
+.darkmode #theme-switch img:last-child{
+    display: block;
+}
+
+/*----------- hide green and gold arrow--------------*/
+#arrow-switch img:last-child{
+    display: none;
+}
+.darkmode #arrow-switch img:first-child{
+    display: none;
+}
+.darkmode #arrow-switch img:last-child{
+    display:inline-block;
+}
+
+
+/*--------------------------------------------------*/
 /* DARK MODE */
 [data-theme="dark"] {
+    --base-color: #ffffff;
+    --base-variant: #C5A46D;
+    --background-primary: #292522;
+    --background-secondary: #31312B;
+
     --base-variant: #34483B;
     --carvao-escuro: #292522;
     --verde-escuro: #31312B;
     --branco-dt: #ffffff;
     --dourado: #C5A46D;
-
 }
 
 /* ESTILO GERAL */
 
 body {
-    background-color: var(--marfim);
-    color: var(--carvao);
+    background-color: var(--background-primary);
+    color: var(--base-color);
     font-family: var(--font-main);
 }
 .background-orders{
@@ -41,7 +92,7 @@ body {
 }
 
 .olive{
-    color: color-mix(#F5EFE5 38%, #292522) 
+    color: var(--content-text); 
 }
 /* FONTES APLICADAS */
 h1,h2,h3,h4,h5 {
@@ -50,7 +101,7 @@ h1,h2,h3,h4,h5 {
 
 /* BOTÕES */
 .btn-light:hover {
-    background-color:var(--marfim);
+    background-color:var(--background-primary);
     border-color: #645a46;
 }
 
@@ -81,12 +132,12 @@ footer p{
 footer a:hover {
     background-color: var(--salvia-clara);
     padding: 5px;
-    color: var(--carvao);
+    color: var(--base-color);
     border-radius: 20px;
     font-weight: bold;
 }
 
-/*-----------homePage elements-----------*/
+/*--------------- Home Page ---------------*/
 
 .button:hover {
     background-color: var(--base-variant);
@@ -115,6 +166,9 @@ footer a:hover {
 }
 
 
+.primary {
+    background-color: var(--background-primary);
+}
 .primary h2{
     font-size: 40px;
 }
@@ -126,12 +180,14 @@ footer a:hover {
 }
 
 
-
 .secondary {
     background-color: var(--background-secondary);
 }
 .secondary h2 {
     font-size: 40px;
+}
+.secondary h4 {
+    color: var(--base-color);
 }
 .secondary a{
     background-color: var(--base-variant);
