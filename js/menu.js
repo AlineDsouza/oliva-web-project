@@ -116,32 +116,27 @@ function showResults(){
 }
 
 //Button handlers
-btnAll.addEventListener("click", (event)  => {
-    event.preventDefault();
+btnAll.addEventListener("click", ()  => {
     removeFilter();
     showResults();
 });
 
-btnDrinks.addEventListener("click", (event)  => {
-    event.preventDefault();
+btnDrinks.addEventListener("click", ()  => {
     filterByTipo("drink");
     showResults();
 });
 
-btnStarters.addEventListener("click", (event)  => {
-    event.preventDefault();
+btnStarters.addEventListener("click", ()  => {
     filterByTipo("starter");
     showResults();
 });
 
-btnMainCouse.addEventListener("click", (event)  => {
-    event.preventDefault();
+btnMainCouse.addEventListener("click", ()  => {
     filterByTipo("main");
     showResults();
 });
 
-btnDessert.addEventListener("click", (event)  => {
-    event.preventDefault();
+btnDessert.addEventListener("click", ()  => {
     filterByTipo("dessert");
     showResults();
 });
