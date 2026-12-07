@@ -35,7 +35,7 @@ fetch("components/navbar.html")
             <img src="/oliva-web-project/icons/sun.svg" alt="">            
         </button>
         <a href="orders.html" aria-label="Ver encomendas"></a>
-        <a href="experience.html">
+        <a href="experience.html#bookTable">
             Book a Table
         </a>
     </div>
