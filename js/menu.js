@@ -87,17 +87,17 @@ function showResults(){
             cardBody.className = "card-body";
             
             const       cardTitle = document.createElement("h5");
-              cardTitle.className = "card-title";
+            cardTitle  .className = "card-title";
             cardTitle.textContent = dish.name;
             cardBody.appendChild(cardTitle);
 
             const       cardText = document.createElement("p");
-              cardText.className = "card-text";
+            cardText  .className = "card-text";
             cardText.textContent = dish.description;
             cardBody.appendChild(cardText);
             
             const       cardPrice = document.createElement("p");
-              cardPrice.className = "badge text-bg-success";
+            cardPrice  .className = "badge text-bg-success";
             cardPrice.textContent = `€${dish.price.toFixed(2)}`;
             cardBody.appendChild(cardPrice);
 
