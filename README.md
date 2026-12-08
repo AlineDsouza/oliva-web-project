@@ -14,7 +14,7 @@ The website combines a clean, elegant visual identity with interactive features 
 
 [**Visit OLIVA**](https://oliva-web-project.vercel.app/index.html)
 
-- 🔗 **GitHub Repository:** [[Add repository URL]](https://github.com/AlineDsouza/oliva-web-project)
+- 🔗 **GitHub Repository:** [OLIVA — GitHub](https://github.com/AlineDsouza/oliva-web-project)
 
 ## 📄 Website Pages
 
