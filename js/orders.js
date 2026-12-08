@@ -104,21 +104,21 @@ for (let i = 0; i < dishes.length; i++) {
                      class="img-fluid w-100 rounded-1"
                      alt="${dishes[i].name}">
 
-                <div class="d-flex justify-content-between align-items-center mt-3">
+            <div class="d-flex justify-content-between align-items-center mt-3">
 
-                    <h3 class="h4 mb-0">${dishes[i].name}</h3>
+                <h3 class="h4 mb-0">${dishes[i].name}</h3>
 
-                    <span class="small text-nowrap ms-2">
-                        €${dishes[i].price.toFixed(2)}
-                    </span>
+                <span class="small text-nowrap ms-2 price">
+                    €${dishes[i].price.toFixed(2)}
+                </span>
 
-                </div>
+            </div>
 
-                <p class="mt-3 mb-2">
-                    ${dishes[i].description}
-                </p>
+            <p class="mt-3 mb-2 olive">
+                ${dishes[i].description}
+            </p>
 
-            <button class="btn btn-light border shadow-sm w-100 mt-auto"
+            <button class="btn btn-green w-100 mt-auto rounded-0"
                     onclick="addToCart(${i})">
                 Add to Order +
             </button>

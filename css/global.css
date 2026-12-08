@@ -88,8 +88,8 @@ body {
     font-family: var(--font-main);
      padding-top: 80px;
 }
-.background-orders{
- background-color: var(--salvia-clara);
+.background-orders {
+    background-color: var(--background-secondary);
 }
 
 .olive{
@@ -165,7 +165,9 @@ footer a:hover {
     color: var(--branco);
     font-size: 12px;
 }
-
+.base-color {
+    color: var(--base-color);
+}
 
 .primary {
     background-color: var(--background-primary);
@@ -250,6 +252,7 @@ footer a:hover {
 /* Navbar */
 .navbar {
     background-color: var(--background-primary);
+    border-bottom: 1px solid var(--background-secondary);
 }
 
 /* Logo */
