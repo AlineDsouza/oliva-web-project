@@ -199,6 +199,14 @@ footer a:hover {
     color: var(--base-variant);
 }
 
+/*------------------ MENU PAGE ------------------ */
+
+#bookTableLink {
+    background-color: var(--salvia-clara);
+    color: var(--base-variant);
+    font-size: 16px;
+}
+
 /*-----------orders elements-----------*/
 .btn-green {
     background-color: var(--base-variant);

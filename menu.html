@@ -27,32 +27,32 @@
     <main>
 
         <!--Section Our Menu-->
-        <section       class="primary py-5">
+        <section       class="secondary text-secondary py-3">
             <div       class="container text-center d-grid gap-4">
-                <small class="subtitle fw-bold">
-                    SEASONAL INGREDIENTS. GLOBAL INSPIRATION.
-                </small>
+                <p class="small text-uppercase mb-3">
+                    Seasonal ingredients. Global inspiration. 
+                </p>
                 
-                <h1>
+                <h1 class="display-3 mb-3">
                     Our Menu.
                 </h1>
                 
-                <small class="text-secondary">
+                <p>
                     A little curiosity in every course. Explore thoughtful dishes that bring the best of the season to your table.
-                </small>
+                </p>
             </div>
         </section>    
     
         <!--Section Search-->
-        <section class="primary py-5">
+        <section class="secondary text-secondary py-3">
             <div class="container text-center">
                      
                 <!--Search Bar-->  
-                <form               class="row row-cols-1 justify-content-center" id="searchForm">
-                    <div            class="col-6">
+                <form               class="row row-cols-1 justify-content-center"   id="searchForm">
+                    <div            class="col-12 col-md-8 col-lg-6">
                         <div        class="input-group"> 
-                            <input  class="form-control" id="searchInput" placeholder="Search a dish..." required >
-                            <button class="btn"          id="btnSearch"          type="submit">Search</button>
+                            <input  class="form-control"  id="searchInput" placeholder="Search a dish..." required >
+                            <button class="btn btn-green" id="btnSearch"          type="submit">Search</button>
                         </div>
                     </div>        
                 </form>
@@ -60,21 +60,21 @@
                 <!--Search Filters-->
                 <div                class="row row-cols-1 justify-content-center mt-3">
                     <div            class="col">
-                        <div        class="btn-group justify-content-space-between gap-3" role="group">
-                            <input  class="btn-check" id="btnAll"        name="btnradio" type="radio" autocomplete="off" checked>
-                            <label  class="btn"      for="btnAll"       >All</label>
+                        <div        class="btn-group justify-content-space-between gap-0 gap-md-3 gap-lg-4" role="group">
+                            <input  class="btn-check"      id="btnAll"        name="btnradio" type="radio" autocomplete="off" checked>
+                            <label  class="btn btn-green" for="btnAll"       >All</label>
                             
-                            <input  class="btn-check" id="btnStarters"   name="btnradio" type="radio" autocomplete="off">
-                            <label  class="btn"      for="btnStarters"  >Starters</label>
+                            <input  class="btn-check"      id="btnStarters"   name="btnradio" type="radio" autocomplete="off">
+                            <label  class="btn btn-green" for="btnStarters"  >Starters</label>
                             
-                            <input  class="btn-check" id="btnMainCourse" name="btnradio" type="radio" autocomplete="off">
-                            <label  class="btn"      for="btnMainCourse">Main Courses</label>
+                            <input  class="btn-check"      id="btnMainCourse" name="btnradio" type="radio" autocomplete="off">
+                            <label  class="btn btn-green" for="btnMainCourse">Main Courses</label>
                             
-                            <input  class="btn-check" id="btnDessert"    name="btnradio" type="radio" autocomplete="off">
-                            <label  class="btn"      for="btnDessert"   >Desserts</label>
+                            <input  class="btn-check"      id="btnDessert"    name="btnradio" type="radio" autocomplete="off">
+                            <label  class="btn btn-green" for="btnDessert"   >Desserts</label>
                             
-                            <input  class="btn-check" id="btnDrinks"     name="btnradio" type="radio" autocomplete="off" >
-                            <label  class="btn"      for="btnDrinks"    >Drinks</label>
+                            <input  class="btn-check"      id="btnDrinks"     name="btnradio" type="radio" autocomplete="off" >
+                            <label  class="btn btn-green" for="btnDrinks"    >Drinks</label>
                         </div>
                     </div> 
                 </div>
@@ -83,20 +83,22 @@
         </section>
 
         <!--Search Results-->
-        <section     class="primary py-5">
-            <div     class="container"                                                                               id="searchContainer">
-                <div class="row justify-content-space-between row-cols-1 row-cols-md-2 row-cols-lg-3 gy-4 gx-4 mt-3" id="searchBox">       
+        <section     class="secondary text-secondary py-3">
+            <div     class="container">
+                <p   class="small mb-3"                                                id="searchResults">
+                </p>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 gx-3 gy-5 mt-3" id="searchBox">       
                 </div>
             </div>
         </section>
 
         <!--Dinner Links-->
-        <section               class="primary py-5">
+        <section               class="secondary text-secondary py-5">
              <div              class="container text-center">
                 <div           class="row row-cols-1 justify-content-center">
                     <div       class="col"> 
                         <div   class="align-items-center text-nowrap">
-                            <a class="btn button rounded-0" href="orders.html">
+                            <a class="btn btn-green rounded-0" href="orders.html">
                                 Order Online
                                 <img src="icons/arrow-up-right-white.svg" alt="white arrow up right">
                             </a>
@@ -104,10 +106,12 @@
                     </div>
                     
                     <div class="col mt-3">
-                        Prefer to dine with us? 
-                        <a href="contact.html">
-                            Book a table
-                        </a>
+                        <p>
+                            Prefer to dine with us? 
+                            <a href="contact.html" class="text-decoration-nonefw-semibold" id="bookTableLink">
+                                Book a table
+                            </a>
+                        </p>
                     </div>
                 </div>
             </div>
