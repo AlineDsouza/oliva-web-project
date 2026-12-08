@@ -12,33 +12,84 @@ fetch("components/navbar.html")
     */
 
    const nav_html_text =`
-   <nav>
-    <!-- Logo -->
-    <a href="../index.html">
-        <span>OLIVA</span>
-    </a>
+<nav class="navbar navbar-expand-lg fixed-top py-2">
+    
+    <div class="container">
 
-    <!-- Menu de navegação -->
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="menu.html">Menu</a></li>
-        <li><a href="orders.html">Orders</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="experience.html">Experience</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-
-    <!-- Ações da navbar -->
-    <div>
-        <button class="" id="theme-switch">
-            <img src="/oliva-web-project/icons/moon.svg" alt="">
-            <img src="/oliva-web-project/icons/sun.svg" alt="">            
-        </button>
-        <a href="orders.html" aria-label="Ver encomendas"></a>
-        <a href="experience.html#bookTable">
-            Book a Table
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html">
+            <span>OLIVA</span>
         </a>
+
+        <!-- Botão menu hambúrguer -->
+        <button 
+            class="navbar-toggler" 
+            type="button" 
+            data-bs-toggle="collapse" 
+            data-bs-target="#navbarContent"
+            aria-controls="navbarContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Conteúdo da navbar -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+
+            <!-- Links de navegação -->
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-1">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="menu.html">Menu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="orders.html">Orders</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="experience.html">Experience</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+            <!-- Ações da navbar -->
+            <div class="d-flex align-items-center gap-3">
+
+            <button class="btn" id="theme-switch" aria-label="Change theme">
+                <img src="icons/moon.svg" alt="">
+                <img src="icons/sun.svg" alt="">
+            </button>
+
+                <!-- Carrinho -->
+                <a href="orders.html" aria-label="View orders">
+                    <!-- Ícone do carrinho -->
+                </a>
+
+                <!-- Book a Table -->
+                <a class="btn btn-book-table" href="experience.html#bookTable">
+                    Book a Table
+                </a>
+
+            </div>
+
+        </div>
+
     </div>
+
 </nav>
 `;
 
