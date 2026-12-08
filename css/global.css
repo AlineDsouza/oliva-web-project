@@ -205,7 +205,7 @@ footer a:hover {
 /*------------------ MENU PAGE ------------------ */
 
 #bookTableLink {
-    background-color: var(--background-secondary);
+    background-color: var(--background-primary);
     color: var(--base-variant);
     font-size: 16px;
 }
