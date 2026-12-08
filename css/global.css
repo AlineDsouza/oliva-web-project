@@ -86,9 +86,10 @@ body {
     background-color: var(--background-primary);
     color: var(--base-color);
     font-family: var(--font-main);
+     padding-top: 80px;
 }
-.background-orders{
- background-color: var(--salvia-clara);
+.background-orders {
+    background-color: var(--background-secondary);
 }
 
 .olive{
@@ -164,7 +165,9 @@ footer a:hover {
     color: var(--branco);
     font-size: 12px;
 }
-
+.base-color {
+    color: var(--base-color);
+}
 
 .primary {
     background-color: var(--background-primary);
@@ -232,6 +235,7 @@ footer a:hover {
 
 .menu-link:hover {
     border-bottom: none;
+}
 /* -------- about us ------ */
 .title-about {
     font-size: 70px;
@@ -249,5 +253,70 @@ footer a:hover {
 
 .staff-photo small {
     font-size: 12px;
-} 
+}
+
+/* MENU DE NAVEGAÇÃP*/
+
+/* Navbar */
+.navbar {
+    background-color: var(--background-primary);
+    border-bottom: 1px solid var(--background-secondary);
+}
+
+/* Logo */
+.navbar-brand {
+    color: var(--base-color);
+    font-family: serif;
+    font-size: 28px;
+    font-weight: 500;
+}
+/* Mantém a cor da logo ao passar o mouse por cima */
+.navbar .navbar-brand:hover {
+    color: var(--base-color);
+}
+
+/* Links */
+.navbar .nav-link {
+    color: var(--base-color);
+    font-size: 15px;
+    transition: color 0.3s ease;
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+    color: var(--base-variant);
+    font-weight: 500;
+    border-bottom: 1px solid var(--base-variant);
+}
+
+/* Botão hambúrguer */
+.navbar-toggler {
+    border: none;
+    box-shadow: none;
+}
+
+/* MENU HAMBÚRGUER */
+
+/* Modo normal:
+   Aplica o filtro para apresentar o ícone
+   do menu hambúrguer na cor escura. */
+.navbar-toggler-icon {
+    filter: brightness(0);
+}
+/* Dark Mode:
+   Quando a classe .darkmode está ativa no body,
+   inverte a cor do ícone para o apresentar a branco,
+   garantindo a sua visibilidade no fundo escuro. */
+.darkmode .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+/* Botão Book a Table */
+.navbar .btn.btn-book-table {
+    background-color: var(--base-variant);
+    color: #FFFFFF !important;
+    border-radius: 2px;
+    font-size: 12px;
+    padding: 10px 16px;
+    text-decoration: none;
 }

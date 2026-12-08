@@ -34,3 +34,27 @@
     --bs-accordion-active-bg: transparent;
     --bs-accordion-active-color: var(--verde-floresta);
 }
+
+/* FAQ - ACCORDION */
+#experienceFAQ .accordion-item,
+#experienceFAQ .accordion-button,
+#experienceFAQ .accordion-body {
+    background-color: var(--background-primary);
+    color: var(--base-color);
+}
+
+#experienceFAQ .accordion-button:not(.collapsed) {
+    background-color: var(--background-secondary);
+}
+
+#experienceFAQ .accordion-body {
+    color: var(--content-text);
+}
+
+#experienceFAQ .accordion-button {
+    box-shadow: none;
+}
+
+.darkmode #experienceFAQ .accordion-button::after {
+    filter: invert(1);
+}
