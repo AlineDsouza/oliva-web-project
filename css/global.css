@@ -205,9 +205,18 @@ footer a:hover {
 /*------------------ MENU PAGE ------------------ */
 
 #bookTableLink {
-    background-color: var(--salvia-clara);
+    background-color: var(--background-secondary);
     color: var(--base-variant);
     font-size: 16px;
+}
+
+@media (max-width: 450px) {
+  .btn-group-sm-mobile > .btn {
+    --bs-btn-padding-y: 0.25rem;
+    --bs-btn-padding-x: 0.5rem;
+    --bs-btn-font-size: 0.875rem;
+    --bs-btn-border-radius: var(--bs-border-radius-sm);
+  }
 }
 
 /*-----------orders elements-----------*/

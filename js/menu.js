@@ -114,9 +114,9 @@ function showResults(){
                 itemCard.className = "card p-0 h-100 secondary text-secondary border border-0";
                 
                 const     cardHeader = document.createElement("div");
-                cardHeader.className = "card-header text-center fw-semibold fs-3";
+                cardHeader.className = "card-header text-center fw-semibold fs-4";
 
-                const       cardTitle = document.createElement("h5");
+                const       cardTitle = document.createElement("h4");
                 cardTitle  .className = "card-title";
                 cardTitle.textContent = dish.name;
                 cardHeader.append(cardTitle);
@@ -131,7 +131,7 @@ function showResults(){
                 
             
                 const       cardText = document.createElement("p");
-                cardText  .className = "card-text";
+                cardText  .className = "olive card-text";
                 cardText.textContent = dish.description;
                 cardBody.append(cardText);
                 
@@ -139,7 +139,7 @@ function showResults(){
                 cardFooter.className = "card-footer";
 
                 const       cardPrice = document.createElement("p");
-                cardPrice  .className = "fw-semibold fs-1 text-end mb-0";
+                cardPrice  .className = "price fw-semibold fs-1 text-end mb-0";
                 cardPrice.textContent = `€${dish.price.toFixed(2)}`;
                 cardFooter.append(cardPrice);
 
