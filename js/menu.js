@@ -111,13 +111,13 @@ function showResults(){
                 itemBox.className = "col mt-3 d-flex align-items-stretch";
 
                 const     itemCard = document.createElement("div");
-                itemCard.className = "card p-0 h-100 secondary text-secondary border border-0";
+                itemCard.className = "card p-0 h-100 primary text-primary border border-0";
                 
                 const     cardHeader = document.createElement("div");
                 cardHeader.className = "card-header text-center fw-semibold fs-4";
 
                 const       cardTitle = document.createElement("h4");
-                cardTitle  .className = "card-title";
+                cardTitle  .className = "card-title base-color fw-semibold";
                 cardTitle.textContent = dish.name;
                 cardHeader.append(cardTitle);
 
