@@ -70,14 +70,11 @@ fetch("components/navbar.html")
             <div class="d-flex align-items-center gap-3">
 
             <button class="btn" id="theme-switch" aria-label="Change theme">
-                <img src="icons/moon.svg" alt="">
-                <img src="icons/sun.svg" alt="">
+                <img src="icons/moon.svg" alt="moon icon" width="25" height="25">
+                <img src="icons/sun-white.svg" alt="sun icon" width="25" height="25">
             </button>
 
-                <!-- Carrinho -->
-                <a href="orders.html" aria-label="View orders">
-                    <!-- Ícone do carrinho -->
-                </a>
+                <!-- Carrinho --><a href="orders.html" aria-label="View orders"><!-- Ícone do carrinho --></a>
 
                 <!-- Book a Table -->
                 <a class="btn btn-book-table" href="experience.html#bookTable">
