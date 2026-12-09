@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -25,6 +24,7 @@
 <body>
     <header>
         <!--Componente Navbar-->
+        <!-- Contentor destinado à navbar partilhada, identificada pelo ID. -->
         <div id="navbar-container"></div>
     </header>
     
@@ -34,14 +34,17 @@
         <!-- Apresentação da experiência-->
 
 
+        <!-- Container responsivo, texto centralizado e espaçamento interno vertical através de py-5. -->
         <section class="container text-center py-5">
 
             <p class="subtitle fw-semibold">
                 GOOD FOOD. BETTER COMPANY.
             </p>   
 
+            <!-- Título principal único da página. display-3 define a dimensão tipográfica do Bootstrap. -->
             <h1 class="display-3">The Experience.</h1>
 
+            <!-- mx-auto aplica margens horizontais automáticas. -->
             <p class="mx-auto">
                 Long lunches, candlelit evenings and conversations worth lingering over.
                 Take a seat — we'll take care of the rest.   
@@ -52,6 +55,8 @@
           <!--Foto do interior do restaurante-->  
           <section class="container">
 
+            <!-- img-fluid adapta a imagem à largura disponível e w-100 ocupa toda a largura do contentor.
+                 object-fit-cover preserva as proporções, podendo recortar a imagem para preencher a área. -->
             <img src="img/place/place-view.png" alt="Interior do restaurante OLIVA" class="img-fluid w-100 object-fit-cover experience-banner">
 
           </section>
@@ -71,6 +76,7 @@
             <!--Galeria de fotos-->
             <div class="row g-3">
                 
+                <!-- No mobile, ocupa 12 colunas; a partir de 768px (md), ocupa 5 das 12 colunas. -->
                 <div class="col-12 col-md-5">
                     
                     <img src="img/place/place-view.png" alt="Interior do restaurante" class="w-100 object-fit-cover gallery-photo">
@@ -106,10 +112,12 @@
                 <h2>A few plates close to our heart.</h2>
 
                 <!--Cards de apresentação dos pratos-->
+                <!-- Apresenta um card por linha no mobile e três a partir de 768px.  -->
                 <div class="row row-cols-1 row-cols-md-3 g-4">
 
                     <!--Primeiro prato-->
                         <div class="col">
+            
                             <div class="card border-0 bg-transparent">
 
                                 <img src="img/dishes/dishes-tartare.png" class="card-img-top rounded-0 object-fit-cover dish-photo" alt="Tuna tartare">
@@ -206,23 +214,28 @@
                     <!--Formulário de reservas-->
                     <div class="col-12 col-md-6">
 
+                        <!-- O ID permite identificar o formulário de reservas no JavaScript.
+                             Ao contrário do formulário de contacto, não possui novalidate, mantendo a validação nativa na submissão. -->
                         <form id="reservationForm">
 
                             <div class="row g-3">
 
                                 <div class="col-12 col-md-6">
+                                    
                                     <label for="reservationName" class="form-label">Full name *</label>
 
                                     <input type="text" class="form-control" id="reservationName" required>                      
                                 </div>
 
                                 <div class="col-12 col-md-6">
+                                    <!-- type="email" permite ao navegador verificar o formato do endereço de email. -->
                                     <label for="reservationEmail" class="form-label">Email address *</label>
 
                                     <input type="email" class="form-control" id="reservationEmail" required>                      
                                 </div>
 
                                 <div class="col-12 col-md-6">
+                                    <!-- type="date" disponibiliza um campo de seleção de data, com validação nativa do tipo de valor. -->
                                     <label for="reservationDate" class="form-label">Date *</label>
 
                                     <input type="date" class="form-control" id="reservationDate" required>                      
@@ -231,6 +244,7 @@
                                 <div class="col-12 col-md-6">
                                     <label for="reservationTime" class="form-label">Preferred time *</label>
 
+                                     <!-- Lista de horários predefinidos. form-select aplica os estilos do Bootstrap e required exige uma opção válida. -->
                                      <select class="form-select" id="reservationTime" required>
 
                                         <option value="" selected disabled>Select a time</option>
@@ -285,6 +299,7 @@
 
                                 <div class="col-12">
                                     <button type="submit" class="btn btn-green">Request Reservation</button>
+
                                     <p id="reservationFeedback" class="mt-2 mb-0" role="status"></p>   
                                 </div>
 
@@ -305,23 +320,30 @@
 
             <div class="row justify-content-center">
 
+                <!-- Ocupa 12 colunas em ecrãs menores e 8 a partir de 992px . -->
                 <div class="col-12 col-lg-8">
 
                     <p class="subtitle text-uppercase fw-semibold">A FEW HELPFUL DETAILS</p>
 
                     <h2 class="base-color">Before you join us.</h2>
 
+                    <!-- Componente interativo Accordion do Bootstrap. accordion-flush remove as bordas exteriores e cantos arredondados.
+                         O ID experienceFAQ identifica o conjunto de perguntas. -->
                     <div class="accordion accordion-flush" id="experienceFAQ">
 
                         <!--Pergunta 1-->
                         <div class="accordion-item">
 
                             <h3 class="accordion-header olive">
+                                <!-- data-bs-toggle="collapse" ativa a expansão e recolha do conteúdo.
+                                     data-bs-target identifica a resposta pelo seu ID. aria-controls associa o botão à resposta.
+                                     aria-expanded="true" indica que a primeira resposta está inicialmente aberta. -->
                                 <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">
                                     What are your opening hours?
                                 </button>
                             </h3>   
 
+                            <!-- data-bs-parent associa as respostas ao mesmo Accordion, permitindo fechar a anterior ao abrir outra. -->
                             <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#experienceFAQ">
 
                                 <div class="accordion-body olive">
@@ -405,15 +427,21 @@
 
 
     <!--Componente Footer-->
+    <!-- Contentor destinado ao footer partilhado entre as páginas. -->
     <div id="footer-container"></div>
 
     <!--Chama os scripts -->
+   
     <script src="js/footer.js"></script>
+    <!-- Script associado à navbar partilhada. -->
     <script src="js/navbar.js"></script>
+    <!-- Script das funcionalidades JavaScript do projeto. -->
     <script src="js/script.js"></script>
+    <!-- Script associado à alternância do tema visual. -->
     <script src="js/darkmode.js"></script>
 
     <!--Link script bootstrap-->
+    <!-- Importa o JavaScript do Bootstrap, necessário para componentes interativos como o Accordion. -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 
 </body>

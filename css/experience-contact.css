@@ -1,15 +1,33 @@
+
+/* Estilos específicos das páginas Experience e Contact.
+   Complementam o CSS global e as classes do Bootstrap,
+   mantendo a identidade visual do projeto OLIVA. */
+
+
+/* CONTACT - LOCALIZAÇÃO */
+
 .location-map {
-    min-height: clamp(11rem, 22vw, 22rem);
+    min-height: clamp(11rem, 22vw, 22rem); /*clamp() permite ajustar a altura mínima de forma responsiva */
     background-image: url("../img/place/place-view.png");
     background-size: cover;
     background-position: center;
 }
 
+/* var() permite reutilizar valores definidos em variáveis CSS. */
 .location-marker { background: var(--verde-floresta); color: var(--branco); }
 
+
+/* EXPERIENCE - IMAGENS */
+
+/* aspect-ratio mantém uma relação de 2.2 para 1 */
 .experience-banner { aspect-ratio: 2.2 / 1; }
+
 .gallery-photo { height: clamp(11rem, 19vw, 19rem); }
+
 .dish-photo { aspect-ratio: 1.28 / 1; }
+
+
+/* TIPOGRAFIA E IDENTIDADE VISUAL */
 
 .oliva-page .section-label {
     color: var(--verde-floresta);
@@ -17,18 +35,47 @@
     letter-spacing: .14em;
     text-transform: uppercase;
 }
+
 .oliva-page h2 { font-size: clamp(2rem, 3.5vw, 3rem); }
+
 .sage-section { background-color: var(--salvia-clara); }
+
+
+/* PERSONALIZAÇÃO DOS COMPONENTES BOOTSTRAP */
+
+/* Personaliza os botões com a classe btn-oliva através
+   das variáveis CSS disponibilizadas pelo Bootstrap.
+
+   Permite alterar as cores dos diferentes estados do botão
+   sem modificar diretamente os ficheiros do Bootstrap. */
+
 .oliva-page .btn-oliva {
+
+    /* Cor do texto e do fundo no estado normal. */
     --bs-btn-color: var(--branco);
     --bs-btn-bg: var(--verde-floresta);
+
+    /* Cores apresentadas quando o cursor passa sobre o botão. */
     --bs-btn-hover-color: var(--branco);
     --bs-btn-hover-bg: var(--carvao);
+
+    /* Cores apresentadas durante a ativação do botão. */
     --bs-btn-active-bg: var(--carvao);
     --bs-btn-active-color: var(--branco);
     --bs-btn-focus-shadow-rgb: 52, 72, 59;
 }
+
+/* :is() permite agrupar vários seletores,
+   evitando a repetição da mesma propriedade CSS. */
 .oliva-page :is(.btn, .form-control, .form-select) { border-radius: 0; }
+
+
+/* EXPERIENCE - FAQ */
+
+/* Personaliza as variáveis CSS do Accordion do Bootstrap.
+   O seletor por ID limita estas alterações ao Accordion
+   identificado como experienceFAQ.*/
+
 #experienceFAQ {
     --bs-accordion-bg: transparent;
     --bs-accordion-active-bg: transparent;
@@ -36,6 +83,10 @@
 }
 
 /* FAQ - ACCORDION */
+
+/* Agrupa os seletores dos itens, botões e respostas do Accordion.
+   Aplica as variáveis de fundo e texto utilizadas pelo projeto,
+   permitindo manter a consistência com o tema visual ativo. */
 #experienceFAQ .accordion-item,
 #experienceFAQ .accordion-button,
 #experienceFAQ .accordion-body {
@@ -43,6 +94,10 @@
     color: var(--base-color);
 }
 
+/* :not() seleciona os botões que não possuem
+   a classe collapsed.
+   Aplica uma cor de fundo diferente para distinguir
+   visualmente a pergunta que se encontra aberta. */
 #experienceFAQ .accordion-button:not(.collapsed) {
     background-color: var(--background-secondary);
 }
@@ -55,6 +110,8 @@
     box-shadow: none;
 }
 
+
+/* DARK MODE */
 .darkmode #experienceFAQ .accordion-button::after {
     filter: invert(1);
 }
