@@ -116,7 +116,7 @@ function showResults(){
                 const     cardHeader = document.createElement("div");
                 cardHeader.className = "card-header text-center fw-semibold fs-4";
 
-                const       cardTitle = document.createElement("h4");
+                const       cardTitle = document.createElement("h5");
                 cardTitle  .className = "card-title base-color fw-semibold";
                 cardTitle.textContent = dish.name;
                 cardHeader.append(cardTitle);
