@@ -6,8 +6,8 @@
     <title>Oliva | Menu</title>
 
     <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link  rel="preconnect" href="https://fonts.googleapis.com">
+    <link  rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
     <!--Link bootstrap-->
@@ -27,40 +27,108 @@
         <div id="navbar-container"></div>        
     </header>
     
-    <main>
-    <!--Search Bar-->     
-        <form         id="searchForm" >
-            <label   for="searchInput">Search</label>
-            <input    id="searchInput" required>
-            <button type="submit"     >Search</button>
-        </form>
+    <main class="background-orders">
 
-    <!--Search Filters-->
-        <div     class="btn-group justify-content-space-between" role="group">
-            <button id="btnAll"        type="button" >ALL</button>
-            <button id="btnStarters"   type="button" >Starters</button>
-            <button id="btnMainCourse" type="button" >Main Course</button>
-            <button id="btnDessert"    type="button" >Desserts</button>
-            <button id="btnDrinks"     type="button" >Drinks</button>
-        </div>
+        <!--Section Our Menu-->
+        <section   class="text-center py-5">
+                <p class="subtitle text-uppercase fw-semibold mb-3">
+                    Seasonal ingredients. Global inspiration. 
+                </p>
+                
+                <h1 class="display-3 mb-3">
+                    Our Menu.
+                </h1>
+                
+                <p class="olive mx-auto">
+                    A little curiosity in every course. Explore thoughtful dishes that bring the best of the season to your table.
+                </p>
+        </section>    
+    
+        <!--Section Search-->
+        <section class="py-3">
+            <div class="container text-center">
+                     
+                <!--Search Bar-->  
+                <form               class="row row-cols-1 justify-content-center"   id="searchForm">
+                    <div            class="col-12 col-md-8 col-lg-6">
+                        <div        class="input-group"> 
+                            <input  class="form-control"  id="searchInput" placeholder="Search a dish..." required >
+                            <button class="btn btn-green" id="btnSearch"          type="submit">Search</button>
+                        </div>
+                    </div>        
+                </form>
+         
+                <!--Search Filters-->
+                <div                class="row row-cols-1 justify-content-center mt-3">
+                    <div            class="col">
+                        <div        class="btn-group btn-group-sm-mobile justify-content-space-between gap-0 gap-md-3 gap-lg-4" role="group">
+                            <input  class="btn-check"      id="btnAll"        name="btnradio" type="radio" autocomplete="off" checked>
+                            <label  class="btn btn-green" for="btnAll"       >All</label>
+                            
+                            <input  class="btn-check"      id="btnStarters"   name="btnradio" type="radio" autocomplete="off">
+                            <label  class="btn btn-green" for="btnStarters"  >Starters</label>
+                            
+                            <input  class="btn-check"      id="btnMainCourse" name="btnradio" type="radio" autocomplete="off">
+                            <label  class="btn btn-green" for="btnMainCourse">Main Courses</label>
+                            
+                            <input  class="btn-check"      id="btnDessert"    name="btnradio" type="radio" autocomplete="off">
+                            <label  class="btn btn-green" for="btnDessert"   >Desserts</label>
+                            
+                            <input  class="btn-check"      id="btnDrinks"     name="btnradio" type="radio" autocomplete="off" >
+                            <label  class="btn btn-green" for="btnDrinks"    >Drinks</label>
+                        </div>
+                    </div> 
+                </div>
 
-    <!--Search Results-->
-        <div          id="searchContainer" class="container">
-            <div      id="searchBox"       class="row justify-content-space-between row-cols-1 row-cols-md-2 row-cols-lg-3 gy-4 gx-4 mt-3">       
             </div>
-        </div>
-    </main>
+        </section>
 
+        <!--Search Results-->
+        <section     class="py-3">
+            <div     class="container">
+                <p   class="small mb-3"                                                id="searchResults">
+                </p>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 gx-3 gy-5 mt-3" id="searchBox">       
+                </div>
+            </div>
+        </section>
+
+        <!--Dinner Links-->
+        <section               class="py-5">
+             <div              class="container text-center">
+                <div           class="row row-cols-1 justify-content-center">
+                    <div       class="col"> 
+                        <div   class="align-items-center text-nowrap">
+                            <a class="btn btn-green rounded-0" href="orders.html">
+                                Order Online
+                                <img src="icons/arrow-up-right-white.svg" alt="white arrow up right">
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="col mt-3">
+                        <p>
+                            Prefer to dine with us? 
+                            <a href="contact.html" class="text-decoration-nonefw-semibold" id="bookTableLink">
+                                Book a table
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
 
     <!--Componente Footer-->
     <div id="footer-container"></div>
 
     <!--Chama os scripts -->
-    <script src="js/footer.js"></script>
-    <script src="js/navbar.js"></script>
-    <script src="js/dishes.js"></script>
-    <script src="js/script.js"></script>
-    <script src="js/menu.js"  ></script>
+    <script src="js/footer.js"  ></script>
+    <script src="js/navbar.js"  ></script>
+    <script src="js/dishes.js"  ></script>
+    <script src="js/script.js"  ></script>
+    <script src="js/menu.js"    ></script>
     <script src="js/darkmode.js"></script>
 
     <!--Link script bootstrap-->
