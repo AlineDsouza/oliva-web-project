@@ -212,13 +212,19 @@ footer a:hover {
     font-size: 16px;
 }
 
-@media (max-width: 450px) {
+@media (max-width: 468px) {
   .btn-group-sm-mobile > .btn {
     --bs-btn-padding-y: 0.25rem;
     --bs-btn-padding-x: 0.5rem;
     --bs-btn-font-size: 0.875rem;
     --bs-btn-border-radius: var(--bs-border-radius-sm);
   }
+}
+
+.btn-green-2 {
+    background-color: var(--base-variant);
+    color: white;
+    font-family: var(--font-main);
 }
 
 /*-----------orders elements-----------*/
