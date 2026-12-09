@@ -2,7 +2,7 @@
 *{
     margin: 0;
     padding: 0;
-    transition: background-color 0.4s;
+    transition: background-color 0.9s;
 }
 
 :root {
@@ -67,18 +67,20 @@
 
 /*--------------------------------------------------*/
 /* DARK MODE */
+/**
 [data-theme="dark"] {
     --base-color: #ffffff;
     --base-variant: #C5A46D;
     --background-primary: #292522;
     --background-secondary: #31312B;
-
+    
     --base-variant: #34483B;
     --carvao-escuro: #292522;
     --verde-escuro: #31312B;
     --branco-dt: #ffffff;
     --dourado: #C5A46D;
 }
+*/
 
 /* ESTILO GERAL */
 
